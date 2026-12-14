@@ -2,7 +2,7 @@
 
 Guía técnica y práctica para desplegar un clúster OKD 4 (la distribución comunitaria de OpenShift) en entornos virtualizados y bare-metal, basada en la experiencia directa de instalación y pruebas reales.
 
-📍 Disponible en: [megahelio.github.io/OKD4-Install-guide](megahelio.github.io/OKD4-Install-guide)
+📍 Disponible en: [megahelio.github.io/OKD4-Install-guide](https://megahelio.github.io/OKD4-Install-guide)
 
 ## 🎓 Origen del proyecto
 
@@ -26,5 +26,9 @@ No es una guía genérica copiada de documentación oficial. Nace de mi propia e
 El trabajo se apoya en documentación oficial y varias guías comunitarias, adaptadas a un entorno académico con recursos limitados.
 
 Fuentes citadas y referenciadas directamente en la sección de recursos del sitio.
+
+Fuente externa principal en la que se basa la implementación:
+
+- Craig Robinson, *Guide: Installing an OKD 4.5 Cluster* (Medium, julio 2020): <https://medium.com/@craig_robinson/guide-installing-an-okd-4-5-cluster-508a2631cbee>
 
 Template: DefenderOfBasic/obsidian-quartz-template
